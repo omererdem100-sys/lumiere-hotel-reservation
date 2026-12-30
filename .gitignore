@@ -1,0 +1,15 @@
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/customers.json
+data/reservations.json
+*.html
